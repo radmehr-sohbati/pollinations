@@ -56,10 +56,11 @@ export const ModelFilterTokens: FC<ModelFilterTokensProps> = ({
             {tokens.map((token) => {
                 const label = MODEL_FILTER_LABELS[token.filter.key];
                 const value = formatFilterValue(token.filter);
-                if (
-                    token.filter.key === "source" ||
-                    token.filter.key === "status"
-                ) {
+            if (
+                token.filter.key === "source" ||
+                token.filter.key === "status" ||
+                token.filter.key === "access"
+            ) {
                     return (
                         <Dropdown
                             key={`${token.index}:${token.filter.key}`}
